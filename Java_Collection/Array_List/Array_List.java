@@ -17,17 +17,17 @@ public class Array_List
         System.out.println(n);
       }
 
-      ArrayList a = new ArrayList();
-      a.add("Bilal");
-      a.add(10);
-      a.add(10.1);
+      // ArrayList a = new ArrayList();
+      // a.add("Bilal");
+      // a.add(10);
+      // a.add(10.1);
 
-      System.out.println(a);
+      // System.out.println(a);
 
-      for(var n : a)
-      {
-        System.out.println(n);
-      }
+      // for(var n : a)
+      // {
+      //   System.out.println(n);
+      // }
 
   }  
 }
